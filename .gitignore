@@ -1,0 +1,7 @@
+.env
+.venv
+discord.log
+databases/*
+!databases/keepme.json
+helpers/__pycache__
+
